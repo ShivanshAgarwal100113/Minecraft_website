@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Overworld</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=VT323&display=swap" rel="stylesheet">
+
+    <style>
+        body {
+            margin: 0;
+            background-color: #000;
+            font-family: 'VT323', monospace;
+            overflow-x: hidden;
+        }
+
+        .bg {
+            min-height: 100vh;
+            width: 100%;
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+            background-attachment: fixed;
+            box-sizing: border-box;
+            display: flex; 
+            flex-direction: column; 
+            justify-content: flex-end; 
+            gap: 120px; 
+            padding: 180px 6% 80px 6%; 
+        }
+
+        .nether {
+            background-image: url('nether.jfif');
+        }
+
+        .lava {
+            background-image: url('lava.jfif');
+        }
+
+        .zigzag-text {
+            color: white;
+            font-family: 'VT323', monospace;
+            background-color: rgba(100, 100, 100, 0.85); 
+            border: 3px solid white; 
+            padding: 16px 24px; 
+            max-width: 460px;
+            font-size: 32px;
+            letter-spacing: 1px;
+            margin: 0; 
+        }
+
+        .zigzag-text.left {
+            align-self: flex-start;
+        }
+
+        .zigzag-text.right {
+            align-self: flex-end;
+            text-align: right;
+        }
+
+        .back-btn {
+            position: fixed;
+            top: 20px;
+            right: 20px;
+            z-index: 100;
+            color: white;
+            background-color: rgba(0, 0, 0, 0.65);
+            text-decoration: none;
+            border: 3px solid white;
+            border-radius: 50px;
+            padding: 8px 25px;
+            font-size: 24px;
+            letter-spacing: 2px;
+        }
+
+        .back-btn:hover {
+            background-color: rgba(255, 255, 255, 0.2);
+        }
+    </style>
+</head>
+
+<body>
+
+    <a href="index.html" class="back-btn">Back Home</a>
+
+    <section class="bg nether">
+        <p class="zigzag-text left">
+            <strong>Explosive Beds:</strong>Beds explode when players try to sleep in the Nether, making them useful as a powerful mining tool.
+        </p>
+
+        <p class="zigzag-text right">
+            <strong> Traveling Help: </strong>1 block travelled in the Nether equals 8 blocks in the Overworld, making it ideal for long-distance travel.
+        </p>
+    </section>
+
+    <section class="bg lava"> 
+        <p class="zigzag-text left">
+            <strong>No Water: </strong>Water cannot be placed normally in the Nether, as it instantly evaporates.
+        </p>
+
+        <p class="zigzag-text right">
+            <strong>Bedrock Ceiling:</strong> The Nether has a bedrock roof at its uppermost layer. The space above it is widely used for building highly efficient farms.
+        </p>
+    </section>
+
+</body>
+
+</html>

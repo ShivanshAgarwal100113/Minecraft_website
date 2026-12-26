@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Overworld</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=VT323&display=swap" rel="stylesheet">
+
+    <style>
+        body {
+            margin: 0;
+            background-color: #000;
+            font-family: 'VT323', monospace;
+            overflow-x: hidden;
+        }
+
+        .bg {
+            min-height: 100vh;
+            width: 100%;
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+            background-attachment: fixed;
+            box-sizing: border-box;
+            display: flex; 
+            flex-direction: column; 
+            justify-content: flex-end; 
+            gap: 120px; 
+            padding: 180px 6% 80px 6%; 
+        }
+
+        .end {
+            background-image: url('end.jfif');
+        }
+
+        .city {
+            background-image: url('city.jfif');
+        }
+
+        .zigzag-text {
+            color: white;
+            font-family: 'VT323', monospace;
+            background-color: rgba(100, 100, 100, 0.85); 
+            border: 3px solid white; 
+            padding: 16px 24px; 
+            max-width: 460px;
+            font-size: 32px;
+            letter-spacing: 1px;
+            margin: 0; 
+        }
+
+        .zigzag-text.left {
+            align-self: flex-start;
+        }
+
+        .zigzag-text.right {
+            align-self: flex-end;
+            text-align: right;
+        }
+
+        .back-btn {
+            position: fixed;
+            top: 20px;
+            right: 20px;
+            z-index: 100;
+            color: white;
+            background-color: rgba(0, 0, 0, 0.65);
+            text-decoration: none;
+            border: 3px solid white;
+            border-radius: 50px;
+            padding: 8px 25px;
+            font-size: 24px;
+            letter-spacing: 2px;
+        }
+
+        .back-btn:hover {
+            background-color: rgba(255, 255, 255, 0.2);
+        }
+    </style>
+</head>
+
+<body>
+
+    <a href="index.html" class="back-btn">Back Home</a>
+
+    <section class="bg end">
+        <p class="zigzag-text left">
+            <strong>Ender Dragon:</strong>The End is home to the Ender Dragon, Minecraft's final boss and one of its biggest challenges.
+        </p>
+
+        <p class="zigzag-text right">
+            <strong>Elytra:</strong>End Cities contain End Ships, where players can find the rare Elytra and unlock the ability to fly.
+        </p>
+    </section>
+
+    <section class="bg city"> 
+        <p class="zigzag-text left">
+            <strong>Floating Islands:</strong>The End is made up of vast floating islands, surrounded by an endless void.
+        </p>
+
+        <p class="zigzag-text right">
+            <strong>No Nether Portals:</strong> Nether portals cannot be activated in the End, meaning players cannot use them to travel to the Nether.
+        </p>
+    </section>
+
+</body>
+
+</html>
