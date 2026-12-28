@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Overworld</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=VT323&display=swap" rel="stylesheet">
+
+    <style>
+        body {
+            margin: 0;
+            background-color: #000;
+            font-family: 'VT323', monospace;
+            overflow-x: hidden;
+        }
+
+        .bg {
+            min-height: 100vh;
+            width: 100%;
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+            background-attachment: fixed;
+            box-sizing: border-box;
+            display: flex;
+            flex-direction: column;
+            justify-content: flex-end;
+            gap: 120px;
+            padding: 180px 6% 80px 6%;
+        }
+
+        .disks {
+            background-image: url('disks.jfif');
+        }
+
+        .blocks {
+            background-image: url('blocks.jfif');
+        }
+
+        .biomes {
+            background-image: url('biomes.jfif');
+        }
+
+        .redstone {
+            background-image: url('redstone.jfif');
+        }
+
+        .time {
+            background-image: url('time.jfif');
+        }
+
+        .zigzag-text {
+            color: white;
+            font-family: 'VT323', monospace;
+            background-color: rgba(100, 100, 100, 0.85);
+            border: 3px solid white;
+            padding: 16px 24px;
+            max-width: 460px;
+            font-size: 32px;
+            letter-spacing: 1px;
+            margin: 0;
+        }
+
+        .zigzag-text.left {
+            align-self: flex-start;
+        }
+
+        .zigzag-text.right {
+            align-self: flex-end;
+            text-align: right;
+        }
+
+        .back-btn {
+            position: fixed;
+            top: 20px;
+            right: 20px;
+            z-index: 100;
+            color: white;
+            background-color: rgba(0, 0, 0, 0.65);
+            text-decoration: none;
+            border: 3px solid white;
+            border-radius: 50px;
+            padding: 8px 25px;
+            font-size: 24px;
+            letter-spacing: 2px;
+        }
+
+        .back-btn:hover {
+            background-color: rgba(255, 255, 255, 0.2);
+        }
+    </style>
+</head>
+
+<body>
+
+    <a href="index.html" class="back-btn">Back Home</a>
+
+    <section class="bg disks">
+        <p class="zigzag-text left">
+            <strong>More than People:</strong> More copies of minecraft have been sold than people in USA.
+        </p>
+
+        <p class="zigzag-text right">
+            <strong>Exact Number:</strong> More than 424,982,183 copies have been sold, GOOGLE IT.
+        </p>
+    </section>
+
+    <section class="bg blocks">
+        <p class="zigzag-text left">
+            <strong>Big Numbers:</strong> A world is made up of 1.38 QUINTILLION blocks.
+        </p>
+
+        <p class="zigzag-text right">
+            <strong>How many types of blocks?:</strong> There are 1135 blocks in minecraft, in the start there were only 3! air, stone and grass
+        </p>
+    </section>
+
+    <section class="bg biomes">
+        <p class="zigzag-text left">
+            <strong>SO MANY BIOMES:</strong> Minecraft has 68 biomes in total!! (62 in bedrock edition)
+        </p>
+
+        <p class="zigzag-text right">
+            <strong>Deep dark:</strong> The Deep Dark biome completely ignores water physics and world terrain rules to hide beneath mountains, acting as a natural "dead zone" where zero normal monsters can ever spawn, except of course, the deadliest boss in the game.
+        </p>
+    </section>
+
+    <section class="bg redstone">
+        <p class="zigzag-text left">
+            <strong>Redstone Runs on Game Logic:</strong> Redstone can transmit signals through solid blocks, allowing you to create hidden circuits, secret doors and traps without exposing a single wire!
+        </p>
+
+        <p class="zigzag-text right">
+            <strong>Redstone's 15-Level Limit:</strong> Redstone signals can travel a maximum of 15 blocks before dying out completely. That's why repeaters are essential for long-distance circuits!
+        </p>
+    </section>
+
+    <section class="bg time">
+        <p class="zigzag-text left">
+            <strong>Redstone Runs on Game Logic:</strong> Redstone can transmit signals through solid blocks, allowing you to create hidden circuits, secret doors and traps without exposing a single wire!
+        </p>
+
+        <p class="zigzag-text right">
+            <strong>Redstone's 15-Level Limit:</strong> Redstone signals can travel a maximum of 15 blocks before dying out completely. That's why repeaters are essential for long-distance circuits!
+        </p>
+    </section>
+
+</body>
+
+</html>
